@@ -28,3 +28,14 @@ Bug Generic Definition of Done (DoD)
 * Code committed in GIT with right tag or Analysis/Trade Off documentation up-to-date in reference-system-documentation repository
 * Code is compliant with coding rules  (SONAR Report as evidence)
 * Acceptance criteria of the related User story are checked and Passed
+
+**Notes**
+
+In addition we will have to manage the following reminder from the Customer : “For each component of the Reference System Software, the contributor shall retrieve the "dev environment" thanks to a README file describing the set-up of the component to contribute”.
+Today each component already provides a POME file.
+This README & POME file should be in the DOD of each component delivery. 
+Please give me your feedbacks.
+
+**Remark from Gregory** 
+
+It is interesting to add as part of the DoD: the disk usage. As of today, our deliverables are mostly PODs with associated CPU/RAM limits. As we changed the way we access filesystems in Reference System, it should be a good idea to also include a disk usage footprint when delivering software. The idea is the same as for CPU/RAM: optimize the resource usage to what’s required. 
